@@ -2,9 +2,9 @@
 
 ## Escopo e situação
 
-Preparei a versão local a partir de 30 de novembro de 2026, usando `concessionaria-site` como base. Preservei as oito páginas e decidi não publicar, criar repositório remoto ou enviar ao Classroom nesta etapa. Vou organizar `Projeto_A2` para o envio.
+Apliquei melhorias no site, usando `concessionaria-site` como base.
 
-**Resultado atual (1 de dezembro de 2026):** conferi a interface e os fluxos locais e integrei o vídeo que gerei, testando avanço e retorno pela rolagem no computador e em simulação de celular. Organizei os ciclos abaixo para preservar o histórico das etapas anteriores e registrei a integração do MP4 e as evidências nos ciclos adicionais.
+**Resultado atual:** conferi a interface e os fluxos locais e integrei o vídeo que gerei, testando avanço e retorno pela rolagem no computador e em simulação de celular. Organizei os ciclos abaixo para preservar o histórico das etapas anteriores e registrei a integração do MP4 e as evidências nos ciclos adicionais.
 
 ## Ambientes e evidências
 
@@ -86,8 +86,6 @@ Minha verificação cobre o navegador e os tamanhos registrados. Não equivale a
 
 Testei o controle da prévia por rolagem: o progresso passou de `0.000` para aproximadamente `0.769` na descida e retornou para aproximadamente `0.385` na subida. A opacidade do frame final acompanhou esses valores. O texto e as ações permaneceram legíveis no computador e no celular.
 
-**Naquela etapa, ainda não aprovei o requisito final do guia:** eu não havia gerado o MP4 nem testado o controlador com o arquivo real. Mantive `videoUrl` como `null` para não requisitar um arquivo inexistente. A conta do Runway que consultei não permitia gerar vídeo no plano conectado.
-
 Registrei os dois frames e o prompt preparado em `video-a2.md`. Planejei um novo ciclo após gerar o MP4, incluindo descida, subida, inversão no meio do percurso, continuidade visual, carregamento e desempenho.
 
 ## Verificação estática final
@@ -119,12 +117,8 @@ Na primeira versão, deixei o site local preparado para meus refinamentos, com o
 - Gerar o MP4 com os dois frames e validar a sequência controlada pela rolagem nos dois sentidos.
 - Revisar a versão final após meus refinamentos.
 - Preparar a pasta `Projeto_A2` para o envio.
-- Criar GitHub público novo e deploy novo no Render quando eu decidir publicar; testar a versão publicada, inclusive em janela anônima.
-- Preencher integrantes e links em `entrega-a2.md` e anexá-lo ao Classroom.
 
-Decidi deixar a publicação e o envio para uma etapa posterior aos refinamentos locais.
-
-## Atualização de 1 de dezembro de 2026 — imagens do catálogo
+## imagens do catálogo
 
 Gerei quatro novas imagens com ImageGen integrado para Toyota Corolla GLi prata, Jeep Renegade Sport grafite, Fiat Argo Drive branco e Fiat Strada Endurance vermelha. Usei os originais da A1 como referências visuais, revisei as saídas e as salvei em `site/assets/images/{corolla,renegade,argo,strada}-a2.webp`, com 1586 × 992 pixels.
 
@@ -140,7 +134,7 @@ Nesta atualização, realizei as seguintes verificações:
 
 Os testes de navegador registrados nos ciclos anteriores pertencem à versão anterior das imagens. Nesta atualização, repeti a inspeção dos assets e as verificações estática e de compatibilidade de dados. Os prompts efetivamente enviados e os créditos das referências estão atualizados em `imagens-a2.md` e na página Sobre.
 
-## Ciclo adicional de 1 de dezembro de 2026 — vídeo real na Hero
+## vídeo real na Hero
 
 **Resultado: integração concluída e rolagem do vídeo confirmada nos dois sentidos.** Este ciclo substitui a pendência de geração/integração do MP4 descrita no histórico anterior.
 
@@ -156,7 +150,7 @@ Evidências: `evidencias/a2/hero-video-testes.json`, `hero-video-integracao.json
 
 Ainda vou concluir meus refinamentos, conferir o projeto em aparelho físico e na hospedagem final, preparar `Projeto_A2`, criar o novo GitHub/Render e enviar ao Classroom. Não publiquei o projeto nesta integração.
 
-## Correção da Hero após relato de imagem estática
+## Correção da Hero após imagem estática
 
 Ao acessar a porta 8001, percebi a cena da estrada sem movimento. A implementação anterior controlava `currentTime` do MP4 e apresentava resultados no navegador integrado, mas eu não observava a animação no meu navegador. Conferi a pasta servida e não atribuí o problema a uma configuração de sistema sem comprovação.
 

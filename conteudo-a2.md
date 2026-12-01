@@ -6,8 +6,6 @@ A partir de 30 de novembro de 2026, revisei o conteúdo editorial usando `conteu
 
 Adotei uma voz direta, acolhedora e informativa. Procurei comunicar valor com clareza, imagens coerentes e benefícios relacionados ao uso do site. Mantive os dados demonstrativos e evitei promessas de aprovação de crédito, inspeção, garantia, menor preço ou atendimento efetivo sem base.
 
-Mantive os rótulos em português do Brasil, os preços em reais e a quilometragem em km. Usei “simulação” e “estimativa” para os cálculos e “visualizar mensagem” para o formulário de contato, pois ele não envia a mensagem.
-
 ## 2. Conteúdo por página
 
 ### Home — `site/index.html`

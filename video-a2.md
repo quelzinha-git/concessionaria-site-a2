@@ -1,9 +1,5 @@
 # Vídeo A2 — Rota Motores
 
-## Situação atual — 1 de dezembro de 2026
-
-**Gerei o vídeo e o integrei por uma sequência de quadros extraídos do MP4, controlada pela rolagem.** Mantive o projeto apenas local, sem publicação.
-
 Preparei um prompt para o Google Flow, gerei o vídeo e salvei o resultado em `assets/video.mp4`, na raiz do projeto. Preservei esse arquivo e fiz uma cópia sem alteração para `site/assets/hero-video.mp4`; conferi que os hashes SHA-256 coincidem. Na primeira integração, usei uma cópia MP4 derivada (`site/assets/hero-video-scroll.mp4`). Ao perceber que a imagem permanecia estática no meu navegador, substituí a exibição por quadros reais extraídos do vídeo, em `site/assets/hero-frames/`. Mantive o MP4 original preservado.
 
 ## Arquivos e características verificadas
@@ -26,7 +22,6 @@ Sedã prata estacionado junto a uma estrada sinuosa no sertão ao amanhecer. A c
 
 Registrei abaixo o prompt de referência que preparei para o Google Flow. Não anexei ao projeto um histórico completo da ferramenta com eventuais ajustes de prompt ou de configuração; por isso, mantenho este texto identificado como a versão de referência.
 
-```text
 Crie um vídeo cinematográfico fotorrealista de 8 segundos, em formato horizontal 16:9, usando a primeira imagem como frame inicial e a segunda como frame final.
 
 Em uma única tomada contínua, mostre o mesmo sedã prata estacionado no mirante pavimentado ao lado de uma estrada sinuosa no sertão brasileiro ao amanhecer. O carro permanece completamente parado, com as rodas imóveis. A câmera realiza uma aproximação lenta, suave e perceptível, com um deslocamento lateral muito discreto para a direita, conectando naturalmente a composição inicial ao enquadramento final. Use velocidade constante, movimento estabilizado e perspectiva natural.
@@ -36,7 +31,7 @@ Preserve a identidade do veículo durante toda a tomada: mesma carroceria, cor p
 Atmosfera serena, elegante e acolhedora, transmitindo liberdade e expectativa por uma nova jornada. Acabamento de fotografia publicitária automotiva, com textura natural e boa definição.
 
 Sem cortes, saltos de câmera, tremores, acelerações bruscas, deformações, mudanças no modelo do carro ou rodas girando. Não adicionar pessoas, outros veículos, placas com texto, logotipos, legendas, títulos ou marcas-d’água. Sem música, narração ou efeitos sonoros.
-```
+
 
 ## Implementação atual — sequência de quadros
 

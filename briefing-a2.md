@@ -1,6 +1,6 @@
 # Briefing A2 — Rota Motores
 
-Revisei este briefing a partir de 30 de novembro de 2026, usando `briefing.md`, `conteudo.md`, `mapa-site.md` e a base da A1 nesta pasta. Registrei aqui minhas decisões para a evolução local do projeto, sem realizar uma nova publicação.
+Revisei este briefing, usando `briefing.md`, `conteudo.md`, `mapa-site.md` e a base da A1 nesta pasta. Registrei aqui minhas decisões para a evolução local do projeto.
 
 ## 1. Continuidade e escopo
 
