@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre a Rota Motores — Projeto acadêmico</title>
+  <meta name="description" content="Conheça a proposta da Rota Motores, uma concessionária fictícia de seminovos criada como projeto acadêmico em Sousa, PB.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <style>
+    .company-facts {
+      display: flex;
+      flex-direction: column;
+      gap: var(--spacing-12);
+      font-size: var(--text-body-sm);
+      line-height: var(--leading-body-sm);
+    }
+    .company-facts li {
+      flex-wrap: wrap;
+      gap: var(--spacing-4) var(--spacing-12);
+    }
+    #creditos-fotos {
+      scroll-margin-top: var(--nav-height);
+    }
+    .photo-credits-list {
+      display: grid;
+      gap: var(--spacing-12);
+      margin-top: var(--spacing-20);
+    }
+  </style>
+  <link rel="stylesheet" href="css/a2.css?v=a2-2">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Ir para o conteúdo</a>
+
+  <!-- Barra de Navegação Global Fixa -->
+  <header class="global-nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-brand" aria-label="Rota Motores Página Inicial">
+        <img src="assets/images/logo.svg" alt="" class="nav-brand-icon">
+        <span>Rota Motores</span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Navegação Principal">
+        <div class="nav-item"><a href="index.html">Início</a></div>
+        <div class="nav-item"><a href="estoque.html">Estoque</a></div>
+        <div class="nav-item"><a href="financiamento.html">Financiamento</a></div>
+        <div class="nav-item active"><a href="sobre.html">Sobre</a></div>
+        <div class="nav-item"><a href="contato.html">Contato</a></div>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="admin.html" class="nav-btn-admin">Gestão</a>
+        <button type="button" class="nav-toggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Drawer de Navegação Mobile -->
+  <nav id="mobile-nav" class="mobile-nav-drawer" aria-label="Menu Mobile">
+    <a href="index.html">Início</a>
+    <a href="estoque.html">Estoque</a>
+    <a href="financiamento.html">Financiamento</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="contato.html">Contato</a>
+    <a href="admin.html">Painel de Gestão</a>
+  </nav>
+
+  <main id="main-content">
+    <!-- Seção Topo / Hero Institucional (Faixa Branca) -->
+    <section class="section section-compact section-white page-intro text-center">
+      <div class="container-narrow"><div class="intro-copy">
+        <span class="section-eyebrow">Conheça a Rota Motores</span>
+        <h1 class="text-heading-lg" style="margin-bottom: 20px;">Mais clareza para imaginar o próximo caminho.</h1>
+        <p class="text-body color-mid-gray text-center" style="margin-bottom: 40px;">A Rota Motores é uma concessionária fictícia de seminovos ambientada em Sousa, Paraíba. Esta vitrine foi criada para tornar a descoberta de veículos mais clara, visual e fácil de explorar.</p>
+
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="estoque.html" class="btn-pill-primary">Explorar estoque</a>
+          <a href="admin.html" class="btn-pill-ghost">Acessar gestão</a>
+        </div>
+      </div><figure class="page-image"><img src="assets/a2/imagem-sobre.webp" alt="Fachada de uma concessionária fictícia em paisagem do sertão, gerada com IA." width="1672" height="941"><figcaption>Cena ilustrativa gerada com IA.</figcaption></figure></div>
+    </section>
+
+    <!-- Seção Detalhes e Identidade (Faixa Canvas) -->
+    <section class="section section-canvas">
+      <div class="container">
+        <div class="grid-2" style="margin-bottom: 48px;">
+          
+          <div class="card-showcase">
+            <span class="section-eyebrow">Fundamentação</span>
+            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Uma escolha começa com informação</h2>
+            <p class="text-body-sm color-deep-gray" style="line-height: 1.6; margin-bottom: 16px;">
+              Reunimos imagens, preço e ficha técnica para que você possa comparar opções e explorar uma estimativa de parcelas em seu próprio ritmo.
+            </p>
+            <p class="text-body-sm color-mid-gray" style="line-height: 1.6;">
+              Desenvolvido para a disciplina de Desenvolvimento de Aplicações Web do IFPB Campus Sousa, o projeto evolui na A2 com comunicação refinada, novas imagens e uma experiência visual mais consistente.
+            </p>
+          </div>
+
+          <div class="card-showcase">
+            <span class="section-eyebrow">Ficha Cadastral</span>
+            <h2 class="text-heading-sm" style="margin-bottom: 16px;">Identidade fictícia da loja</h2>
+            <ul class="company-facts">
+              <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
+                <span class="color-mid-gray">Nome Comercial:</span>
+                <strong>Rota Motores</strong>
+              </li>
+              <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
+                <span class="color-mid-gray">Segmento:</span>
+                <strong>Seminovos e Financiamento</strong>
+              </li>
+              <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
+                <span class="color-mid-gray">Localidade:</span>
+                <strong>Sousa, Paraíba</strong>
+              </li>
+              <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
+                <span class="color-mid-gray">Início das Atividades:</span>
+                <strong>10 de novembro de 2026</strong>
+              </li>
+              <li style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--color-cool-wash); padding-bottom: 8px;">
+                <span class="color-mid-gray">Situação Cadastral:</span>
+                <span style="color: var(--color-success); font-weight: 600;">Ativa (Demonstração)</span>
+              </li>
+              <li style="display: flex; justify-content: space-between;">
+                <span class="color-mid-gray">Canal Social:</span>
+                <span class="color-blue">@rotamotores</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+
+<div class="panel-surface"><span class="section-eyebrow">No seu ritmo</span><h2 class="text-heading-sm" style="margin-bottom:20px">Como funciona a experiência.</h2><div class="grid-3"><div><h3 class="card-title">Explore</h3><p class="text-body-sm color-mid-gray">Compare o estoque e abra as fichas para conhecer os dados de cada veículo.</p></div><div><h3 class="card-title">Planeje</h3><p class="text-body-sm color-mid-gray">A simulação é acadêmica. O formulário de contato mostra uma prévia local da mensagem.</p></div><div><h3 class="card-title">Organize</h3><p class="text-body-sm color-mid-gray">Os registros e as imagens cadastrados na gestão ficam neste navegador.</p></div></div></div>
+      </div>
+    </section>
+    <section id="creditos-fotos" class="section section-compact section-white">
+      <div class="container">
+        <h2 class="section-title">Créditos das fotos</h2>
+        <p class="section-desc">As cenas editoriais, os dois frames da Hero e as imagens dos quatro veículos padrão foram gerados com IA. São ilustrativos, não representam uma loja real e não comprovam equipamentos ou condições de veículos reais. Para as imagens do Corolla, Renegade, Argo e Strada, foram usadas como referências visuais as fotografias da A1 creditadas abaixo.</p>
+        <ul class="photo-credits-list text-caption">
+          <li>Showroom Toyota AMLUX, por Mytho88. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:AMLUX_02.jpg">Foto original</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li>Toyota Corolla Altis, por Poramin. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:Toyota_Corolla_Altis_Front_27082022.jpg">Foto original</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Jeep Renegade, por Benespit. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:0_Jeep_Renegade_1.jpg">Foto original</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li>Fiat Argo Drive e Fiat Strada Endurance, por Maxi-Napo-99. <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:2023_Fiat_Argo_1.3_Drive_(facelift,_Brazil).jpg">Foto do Argo</a> · <a class="hairline-link" href="https://commons.wikimedia.org/wiki/File:2023_Fiat_Strada_1.4_Fire_Endurance.jpg">Foto da Strada</a> · <a class="hairline-link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Global -->
+  <footer class="global-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-brand-title">Rota Motores</div>
+          <p class="text-caption color-mid-gray">
+            Um próximo caminho começa com uma escolha bem informada. Concessionária fictícia em Sousa, PB.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-links-group">
+            <h4>Navegação</h4>
+            <a href="index.html">Início</a>
+            <a href="estoque.html">Estoque</a>
+            <a href="financiamento.html">Financiamento</a>
+            <a href="sobre.html">Sobre o Projeto</a>
+            <a href="contato.html">Contato</a>
+          </div>
+
+          <div class="footer-links-group">
+            <h4>Gestão</h4>
+            <a href="admin.html">Painel Administrativo</a>
+            <a href="login.html">Login Gestor</a>
+          </div>
+
+          <div class="footer-links-group">
+            <h4>Atendimento Ilustrativo</h4>
+            <span class="text-caption color-mid-gray">Sousa, Paraíba</span>
+            <span class="text-caption color-mid-gray">contato@rotamotores.example</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-notice">
+          Projeto acadêmico · Veículos e valores demonstrativos · IFPB Campus Sousa
+        </div>
+        <div>
+          © 2026 Rota Motores. Todos os direitos reservados.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/nav.mjs?v=a2-2"></script>
+</body>
+</html>
